@@ -1,6 +1,4 @@
-# Welcome to the for-sale-api wiki!
-
-## Visão Geral
+# Visão Geral
 
 O sistema "For Sale" é uma plataforma de e-commerce que conecta compradores e vendedores de quaisquer seguimentos. Ele permitirá o cadastro de produtos, transações comerciais e comunicação direta entre comerciantes e cosumidores. 
 
