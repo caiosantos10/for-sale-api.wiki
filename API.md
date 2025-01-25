@@ -62,7 +62,7 @@ O código compilado foi gerado na pasta build.
 
 ## Estrutura do Projeto
 
-### API Restful com Node.js, Express, Typescript, TypeORM, Postgres, Redis, Docker...
+> API Restful com Node.js, Express, Typescript, TypeORM, Postgres, Redis, Docker...
 
 Estrutura de pastas:
 
@@ -115,7 +115,7 @@ Iniciamos configurando o objeto `paths` do `tsconfig.json`, que permite criar um
 }
 ```
 
-> Nesta videoaula ficou faltando instalar a biblioteca que irá indicar ao nosso script do `ts-node-dev`, como interpretar os atalhos que configuramos iniciando com o caracter `@`.
+> Instalar a biblioteca que irá indicar ao nosso script do `ts-node-dev`, como interpretar os atalhos que configuramos iniciando com o caracter `@`.
 
 O nome dessa biblioteca é `tsconfig-paths`, e para instalar execute o seguinte comando no terminal (na pasta do projeto):
 
