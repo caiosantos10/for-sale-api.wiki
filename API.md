@@ -4,8 +4,6 @@
   </a>
 </p>
 
-# Visão Geral do Projeto
-
 ## Criação do projeto
 
 Inicializando projeto package.json
