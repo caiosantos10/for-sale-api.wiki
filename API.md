@@ -4,7 +4,7 @@
   </a>
 </p>
 
-## Criação do projeto
+# Criação do projeto
 
 Inicializando projeto package.json
 ```
@@ -58,11 +58,9 @@ npx tsc
 ```
 O código compilado foi gerado na pasta build.
 
-## Estrutura do Projeto
+# Estrutura de Pastas
 
 > API Restful com Node.js, Express, Typescript, TypeORM, Postgres, Redis, Docker...
-
-Estrutura de pastas:
 
 `config` - configurações de bibliotecas externas, como por exemplo, autenticação, upload, email, etc.
 
