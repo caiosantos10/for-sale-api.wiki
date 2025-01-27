@@ -58,7 +58,7 @@ npx tsc
 ```
 O código compilado foi gerado na pasta build.
 
-## Estrutura de Pastas
+# Estrutura de Pastas
 
 > API Restful com Node.js, Express, Typescript, TypeORM, Postgres, Redis, Docker...
 
@@ -72,7 +72,7 @@ O código compilado foi gerado na pasta build.
 - Não pode haver mais de um produto com o mesmo nome;
 - Não pode haver um mesmo email sendo usado por mais de um usuário;
 
-## Configurando as importações
+# Configurando as importações
 
 Podemos usar um recurso que facilitará o processo de importação de arquivos em nosso projeto.
 
