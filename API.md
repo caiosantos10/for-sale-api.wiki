@@ -58,7 +58,7 @@ npx tsc
 ```
 O código compilado foi gerado na pasta build.
 
-# Estrutura de Pastas
+## Estrutura de Pastas
 
 > API Restful com Node.js, Express, Typescript, TypeORM, Postgres, Redis, Docker...
 
