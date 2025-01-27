@@ -6,13 +6,19 @@ Aqui definiremos a estrutura a ser seguida na implementação da aplicação. Co
 
 Frontend:
 
+## Módulo de Autenticação
+Lib de frontend que seja responsável pela autenticação e autorização do sistema.
+
+## Módulo de Componentes
+Lib frontend que seja responsável pela organização dos componentes compartilhados da aplicação.
+
 * Responsável pela interface com o usuário (UI).
 
 * Desenvolvido em Angular utilizando Angular Material para componentes visuais.
 
 Backend:
 
-* Responsável pela lógica de negócios e manipulação de dados.
+* API responsável pela lógica de negócios e manipulação de dados.
 
 * Desenvolvido em Node.js com NestJS (estrutura modular e escalável).
 
