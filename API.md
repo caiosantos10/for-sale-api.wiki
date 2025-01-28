@@ -109,3 +109,35 @@ Agora, para importar qualquer arquivo no projeto, inicie o caminho com um dos `p
 > Dependência para mapeamento objeto-relacional com o banco de dados. Utilizaremos o postgres.
 
 O passo a passo está descrito no arquivo README.md do repositório: https://github.com/typeorm/typeorm
+
+O arquivo de configuração:
+```
+import 'reflect-metadata';
+import { DataSource } from "typeorm";
+
+const AppDataSource = new DataSource({
+    type: "postgres",
+    host: "localhost",
+    port: 5432,
+    username: "admin",
+    password: "admin",
+    database: "forsale ",
+    entities: [
+        "./src/modules/**/typeorm/entities/*.ts"
+    ],
+    migrations: [
+        "./src/shared/typeorm/migrations/*.ts"
+    ],
+    synchronize: true,
+    logging: false,
+});
+
+// to initialize the initial connection with the database, register all entities
+// and "synchronize" database schema, call "initialize()" method of a newly created database
+// once in your application bootstrap
+AppDataSource.initialize()
+    .then(() => {
+        // here you can start to work with your database
+    })
+    .catch((error) => console.log(error))
+```
