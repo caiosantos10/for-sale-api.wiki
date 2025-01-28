@@ -104,3 +104,8 @@ Depois de instalar o `tsconfig-paths`, ajustar o script `dev` no arquivo `packag
 
 
 Agora, para importar qualquer arquivo no projeto, inicie o caminho com um dos `paths` configurados, usando o `CTRL+SPACE` para usar o autocomplete.
+
+## Instalação do TypeORM
+> Dependência para mapeamento objeto-relacional com o banco de dados. Utilizaremos o postgres.
+
+O passo a passo está descrito no repositório: https://github.com/typeorm/typeorm
