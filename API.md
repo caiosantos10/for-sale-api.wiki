@@ -141,3 +141,44 @@ AppDataSource.initialize()
     })
     .catch((error) => console.log(error))
 ```
+
+## Docker Compose
+> Foi criado o arquivo docker-compose.yml na raiz do projeto para estruturar a configuração do ambiente (variáveis de ambiente, volumes, redes, etc.) e ser facilmente replicável em qualquer máquina.
+
+```
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:latest
+    container_name: forsale_container
+    environment:
+      POSTGRES_USER: forsale
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: forsale
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+```
+
+Após criar o arquivo `docker-compose.yml`, você pode criar e iniciar os containers com o seguinte comando:
+
+```bash
+docker-compose up -d
+```
+
+Esse comando faz o seguinte:
+- **`up`**: Cria e inicia os containers definidos no `docker-compose.yml`.
+- **`-d`**: Inicia os containers em segundo plano (modo "detached").
+
+Se você quiser reconstruir os containers, pode usar:
+
+```bash
+docker-compose up -d --build
+```
+
+Isso irá forçar o Docker a reconstruir as imagens antes de iniciar os containers.
