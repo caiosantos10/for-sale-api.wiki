@@ -10,10 +10,10 @@ Da mesma forma otimizar a maneira com a qual a loja oferece e comercializa seu p
 
 ## Frontend:
 
-## Módulo de Autenticação
+### Módulo de Autenticação
 Lib de frontend que seja responsável pela autenticação e autorização do sistema.
 
-## Módulo de Componentes
+### Módulo de Componentes
 Lib frontend que seja responsável pela organização dos componentes compartilhados da aplicação.
 
 * Responsável pela interface com o usuário (UI).
