@@ -8,7 +8,7 @@ Da mesma forma otimizar a maneira com a qual a loja oferece e comercializa seu p
 
 # Camadas do Sistema
 
-Frontend:
+## Frontend:
 
 ## Módulo de Autenticação
 Lib de frontend que seja responsável pela autenticação e autorização do sistema.
@@ -20,27 +20,27 @@ Lib frontend que seja responsável pela organização dos componentes compartilh
 
 * Desenvolvido em Angular utilizando Angular Material para componentes visuais.
 
-Backend:
+## Backend:
 
 * API responsável pela lógica de negócios e manipulação de dados.
 
 * Desenvolvido em Node.js com NestJS (estrutura modular e escalável).
 
-Banco de Dados:
+## Banco de Dados:
 
 * Gerencia os dados de usuários, produtos, vendas, etc.
 
 * Banco relacional: PostgreSQL, utilizando Sequelize ou TypeORM como ORM.
 
-Armazenamento de Arquivos:
+## Armazenamento de Arquivos:
 
 * Fotos de produtos armazenadas em Azure Blob Storage ou AWS S3.
 
-Serviços de Pagamento:
+## Serviços de Pagamento:
 
 * Integração com gateways como Mercado Pago, PagSeguro e suporte ao Pix.
 
-Infraestrutura:
+## Infraestrutura:
 
 * Contêinerização com Docker.
 
