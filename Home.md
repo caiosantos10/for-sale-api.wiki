@@ -6,11 +6,7 @@ A ideia é possibilitar acesso às lojas de uma forma centralizada e sem necessi
 
 Da mesma forma otimizar a maneira com a qual a loja oferece e comercializa seu produto, agilizando processos e otimizando o tempo de todas as partes interessadas.
 
-# Estrutura da Arquitetura
-
-Aqui definiremos a estrutura a ser seguida na implementação da aplicação. Como serão divididas as partes para melhor organizar o desenvolvimento e processos de entrega e integração do código.
-
-## Camadas do Sistema
+# Camadas do Sistema
 
 Frontend:
 
